@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - Контакты | Свяжитесь с Андреем Манукяном</title>
+    <meta name="description" content="Контактная информация Андрея Манукяна. Форма обратной связи для сотрудничества и связи.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <style>
+        /* Улучшенные стили для доступности */
+        .focus-visible {
+            outline: 3px solid #0d6efd;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+        .btn:focus, .form-control:focus, .form-select:focus {
+            box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+        }
+        .required-field::after {
+            content: " *";
+            color: #dc3545;
+        }
+        .contact-item {
+            transition: all 0.3s ease;
+        }
+        .contact-item:focus-within {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to main content links -->
+    <nav aria-label="Быстрая навигация" class="sr-only">
+        <a href="#main-content">Перейти к основному содержанию</a>
+        <a href="#contact-form">Перейти к форме обратной связи</a>
+        <a href="#contact-info">Перейти к контактной информации</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" role="navigation" aria-label="Основное меню">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="../index.html" aria-label="Андрей Манукян - вернуться на главную">
+                    <i class="bi bi-code-slash me-2" aria-hidden="true"></i>Андрей Манукян
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Переключить навигацию">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projects.html">Проекты</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="diary.html">Дневник</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contacts.html" aria-current="page">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Contacts Section -->
+        <section class="contacts-page py-5 mt-5" aria-labelledby="contacts-heading">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-12">
+                        <h1 id="contacts-heading" class="display-4 text-center mb-4">Контакты</h1>
+                        <p class="lead text-center text-muted">Свяжитесь со мной для сотрудничества и обсуждения проектов</p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <!-- Contact Info -->
+                    <div class="col-lg-4 mb-5">
+                        <div id="contact-info" class="contact-info" aria-labelledby="contact-info-heading">
+                            <h2 id="contact-info-heading" class="h4 mb-4">Контактная информация</h2>
+                            
+                            <div class="contact-item card mb-3" tabindex="0">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-envelope fs-1 text-primary mb-3" aria-hidden="true"></i>
+                                    <h3 class="h5">Электронная почта</h3>
+                                    <p class="text-muted mb-2">manukyan.andrey@mirea.edu</p>
+                                    <a href="mailto:manukyan.andrey@mirea.edu" class="btn btn-outline-primary btn-sm" 
+                                       aria-label="Написать письмо на manukyan.andrey@mirea.edu">
+                                        Написать email
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item card mb-3" tabindex="0">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-telephone fs-1 text-success mb-3" aria-hidden="true"></i>
+                                    <h3 class="h5">Телефон</h3>
+                                    <p class="text-muted mb-2">+7 (999) 123-45-67</p>
+                                    <a href="tel:+79991234567" class="btn btn-outline-success btn-sm"
+                                       aria-label="Позвонить по номеру +7 999 123-45-67">
+                                        Позвонить
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item card mb-3" tabindex="0">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-github fs-1 text-dark mb-3" aria-hidden="true"></i>
+                                    <h3 class="h5">GitHub</h3>
+                                    <p class="text-muted mb-2">github.com/manukyan</p>
+                                    <a href="https://github.com/manukyan" class="btn btn-outline-dark btn-sm" 
+                                       target="_blank" rel="noopener noreferrer"
+                                       aria-label="Открыть профиль GitHub в новой вкладке">
+                                        Перейти в GitHub
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item card" tabindex="0">
+                                <div class="card-body text-center">
+                                    <i class="bi bi-geo-alt fs-1 text-danger mb-3" aria-hidden="true"></i>
+                                    <h3 class="h5">Местоположение</h3>
+                                    <p class="text-muted">Москва, Россия</p>
+                                    <span class="text-muted small">Доступен для удаленной работы</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="col-lg-8">
+                        <div id="contact-form" class="contact-form card" aria-labelledby="form-heading">
+                            <div class="card-body">
+                                <h2 id="form-heading" class="card-title h3 mb-4">Напишите мне</h2>
+                                <p class="text-muted mb-4">Заполните форму ниже, и я свяжусь с вами в ближайшее время</p>
+                                
+                                <form id="contactForm" novalidate aria-describedby="form-instructions">
+                                    <div id="form-instructions" class="sr-only">
+                                        Форма обратной связи. Все поля, помеченные звездочкой, обязательны для заполнения.
+                                    </div>
+                                    
+                                    <fieldset>
+                                        <legend class="h4 mb-3">Контактные данные</legend>
+                                        
+                                        <div class="row">
+                                            <div class="col-md-6 mb-3">
+                                                <label for="name" class="form-label required-field">
+                                                    Ваше имя
+                                                </label>
+                                                <input type="text" class="form-control" id="name" name="name" 
+                                                       required aria-required="true"
+                                                       aria-describedby="name-help name-error"
+                                                       placeholder="Введите ваше полное имя">
+                                                <div id="name-help" class="form-text">
+                                                    Укажите ваше имя и фамилию
+                                                </div>
+                                                <div id="name-error" class="invalid-feedback" aria-live="polite">
+                                                    Пожалуйста, введите ваше имя
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label for="email" class="form-label required-field">
+                                                    Электронная почта
+                                                </label>
+                                                <input type="email" class="form-control" id="email" name="email"
+                                                       required aria-required="true"
+                                                       aria-describedby="email-help email-error"
+                                                       placeholder="example@mail.ru">
+                                                <div id="email-help" class="form-text">
+                                                    Мы не передаем ваш email третьим лицам
+                                                </div>
+                                                <div id="email-error" class="invalid-feedback" aria-live="polite">
+                                                    Пожалуйста, введите корректный email адрес
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="subject" class="form-label required-field">
+                                                Тема сообщения
+                                            </label>
+                                            <input type="text" class="form-control" id="subject" name="subject"
+                                                   required aria-required="true"
+                                                   aria-describedby="subject-help subject-error"
+                                                   placeholder="О чём вы хотите поговорить?">
+                                            <div id="subject-help" class="form-text">
+                                                Кратко опишите тему вашего обращения
+                                            </div>
+                                            <div id="subject-error" class="invalid-feedback" aria-live="polite">
+                                                Пожалуйста, введите тему сообщения
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-4">
+                                            <label for="message" class="form-label required-field">
+                                                Ваше сообщение
+                                            </label>
+                                            <textarea class="form-control" id="message" name="message" rows="5"
+                                                      required aria-required="true"
+                                                      aria-describedby="message-help message-error"
+                                                      placeholder="Опишите детали вашего предложения или задайте вопрос..."></textarea>
+                                            <div id="message-help" class="form-text">
+                                                Чем подробнее вы опишете ситуацию, тем точнее я смогу вам помочь
+                                            </div>
+                                            <div id="message-error" class="invalid-feedback" aria-live="polite">
+                                                Пожалуйста, введите текст сообщения
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                            <button type="reset" class="btn btn-outline-secondary me-md-2"
+                                                    aria-label="Очистить все поля формы">
+                                                Очистить форму
+                                            </button>
+                                            <button type="submit" class="btn btn-primary btn-lg px-4"
+                                                    aria-describedby="submit-instructions">
+                                                Отправить сообщение
+                                            </button>
+                                        </div>
+                                        <div id="submit-instructions" class="sr-only">
+                                            После отправки формы вы получите уведомление об успешной отправке
+                                        </div>
+                                    </fieldset>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Container for accessibility messages -->
+    <div id="toastContainer" class="toast-container position-fixed top-0 end-0 p-3" 
+         aria-live="polite" aria-atomic="true" style="z-index: 9999;"></div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4" role="contentinfo">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 Андрей Манукян. Все права защищены.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="contacts.html" class="text-white text-decoration-none">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts/form-validation.js"></script>
+    <script>
+        // Улучшенная обработка фокуса для доступности
+        document.addEventListener('DOMContentLoaded', function() {
+            // Добавляем улучшенные стили фокуса
+            function handleFirstTab(e) {
+                if (e.key === 'Tab') {
+                    document.body.classList.add('user-is-tabbing');
+                    window.removeEventListener('keydown', handleFirstTab);
+                }
+            }
+            window.addEventListener('keydown', handleFirstTab);
+
+            // Улучшенная навигация по карточкам
+            const contactItems = document.querySelectorAll('.contact-item');
+            contactItems.forEach(item => {
+                item.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        const link = this.querySelector('a');
+                        if (link) link.click();
+                    }
+                });
+            });
+
+            // Динамическое обновление ARIA-атрибутов при валидации
+            const form = document.getElementById('contactForm');
+            if (form) {
+                const inputs = form.querySelectorAll('input, textarea');
+                inputs.forEach(input => {
+                    input.addEventListener('input', function() {
+                        if (this.checkValidity()) {
+                            this.setAttribute('aria-invalid', 'false');
+                        } else {
+                            this.setAttribute('aria-invalid', 'true');
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
